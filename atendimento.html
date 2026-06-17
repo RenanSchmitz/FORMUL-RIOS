@@ -3,10 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Atendimento</title>
 </head>
 <body>
-    
+         <form action=""> k </form method="post" name="atendimento" >
+        <label for="nome">Nome Completo:</label><br>
+        <input type="text" name="nome" id="nome" size="40"> <br>
+
+        <br>
+
+        <label for="email">Email:</label> <br>
+        <input type="text" name="email" id="email" size="40"> <br>
+
+        <br>
+
+        <label for="senha">Senha:</label><br>
+        <input type="password" name="senha" id="senha" size="40"><br>
+
+        <br>   
+
+        <label for="Confirmação">Confirmação de Senha:</label><br>
+        <input type="password" name="senha_2" id="senha_2" size="40"br>
+
+        <br>
+
+        <label for="atendimento">Tipo de Atendimento:</label><br>
+        <select name="atendimento" id="atendimento" size="1">
+            <option value="1">Dúvida</option>
+            <option value="2">Sugestão</option>
+            <option value="3">Reclamação</option>
+        </select>
+        <br>
+
+        <br>  
+
+        <label for="priori">Prioridade:</label><br>
+        <input type="radio" name="priori" id="priori" size="40" checked> Baixa <br>
+        <input type="radio" name="priori" id="priori" size="40"> Média <br>
+        <input type="radio" name="priori" id="priori" size="40"> Alta <br>
+
+        <br> 
+
+        <label for="descri">Descrição:</label><br>
+        <textarea name="descri" id="descri" rows="4" cols="100"></textarea><br>
+        <br>  
+
+        
+         <label for="arquivo">Anexo de Arquivo: </label><br>
+        <input type="file" name="arquivo" id="arquivo" size="40"> <br>
+        <br>  
+
+         <label for="contato">Eu autorizo o contato </label><br>
+        <input type="checkbox" name="autorizacao" id="autorizacao" size="40"> <br>
+        <br>  
+
+        <input type="submit" value="Enviar" name="enviar" id="enviar" size="40"> <br>
+        <br>  
+
+        
+
+
+
+
     
 </body>
 </html>
